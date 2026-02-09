@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>행동 | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="header scrolled">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">
+        <span class="logo-text">JEON</span>
+      </a>
+      <nav class="nav">
+        <ul class="nav-list">
+          <li><a href="index.html#hero" class="nav-link">Home</a></li>
+          <li><a href="index.html#projects" class="nav-link">Projects</a></li>
+          <li><a href="index.html#contact" class="nav-link">Contact</a></li>
+        </ul>
+        <button class="nav-toggle" aria-label="메뉴 열기">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </nav>
+    </div>
+    <div class="nav-overlay"></div>
+    <div class="nav-mobile">
+      <ul class="nav-mobile-list">
+        <li><a href="index.html#hero" class="nav-mobile-link">Home</a></li>
+        <li><a href="index.html#projects" class="nav-mobile-link">Projects</a></li>
+        <li><a href="index.html#contact" class="nav-mobile-link">Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main class="project-detail-page">
+    <div class="container">
+      <a href="index.html#projects" class="back-link">← 프로젝트 목록</a>
+      <article class="project-detail">
+        <div class="project-detail-image">
+          <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=1200&q=85" alt="행동 프로젝트">
+        </div>
+        <div class="project-detail-body">
+          <h1 class="project-detail-title">행동</h1>
+          <p class="project-detail-desc">반응형 웹 애플리케이션 설계 및 개발. 사용자 경험을 고려한 인터페이스 구현.</p>
+          <div class="project-tags">
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>JavaScript</span>
+          </div>
+          <div class="project-detail-content">
+            <p>이 프로젝트에서는 모바일과 PC 환경 모두에서 최적화된 반응형 웹 애플리케이션을 설계하고 개발했습니다. 사용자 경험(UX)을 우선으로 고려하여 직관적인 인터페이스와 접근성을 갖춘 화면을 구현했습니다.</p>
+          </div>
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p class="footer-text">© 2025 Portfolio. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
