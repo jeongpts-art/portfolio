@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio | 개인 포트폴리오</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- 로고 & 네비게이션 -->
+  <header class="header">
+    <div class="container header-inner">
+      <a href="#" class="logo">
+        <span class="logo-text">Portfolio</span>
+      </a>
+      <nav class="nav">
+        <ul class="nav-list">
+          <li><a href="#hero" class="nav-link">Home</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+        <button class="nav-toggle" aria-label="메뉴 열기">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </nav>
+    </div>
+    <div class="nav-overlay"></div>
+    <div class="nav-mobile">
+      <ul class="nav-mobile-list">
+        <li><a href="#hero" class="nav-mobile-link">Home</a></li>
+        <li><a href="#projects" class="nav-mobile-link">Projects</a></li>
+        <li><a href="#contact" class="nav-mobile-link">Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <!-- 히어로 섹션 -->
+    <section id="hero" class="hero">
+      <div class="hero-bg">
+        <div class="hero-image"></div>
+        <div class="hero-overlay"></div>
+      </div>
+      <div class="container hero-content">
+        <p class="hero-label">안녕하세요</p>
+        <h1 class="hero-title">창의적인 <span class="highlight">개발자</span>입니다</h1>
+        <p class="hero-desc">디자인과 코드로 가치를 만듭니다.</p>
+        <a href="#projects" class="btn btn-primary">프로젝트 보기</a>
+      </div>
+      <div class="hero-scroll">
+        <span>Scroll</span>
+        <div class="scroll-line"></div>
+      </div>
+    </section>
+
+    <!-- 프로젝트 섹션 -->
+    <section id="projects" class="projects">
+      <div class="container">
+        <h2 class="section-title">Projects</h2>
+        <p class="section-desc">최근 작업한 프로젝트들을 소개합니다.</p>
+        <div class="project-grid">
+          <article class="project-card">
+            <div class="project-card-image">
+              <div class="project-placeholder project-1"></div>
+            </div>
+            <div class="project-card-body">
+              <h3 class="project-title">웹 앱 프로젝트</h3>
+              <p class="project-desc">반응형 웹 애플리케이션 설계 및 개발. 사용자 경험을 고려한 인터페이스 구현.</p>
+              <div class="project-tags">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JavaScript</span>
+              </div>
+              <a href="#" class="project-link">자세히 보기 →</a>
+            </div>
+          </article>
+          <article class="project-card">
+            <div class="project-card-image">
+              <div class="project-placeholder project-2"></div>
+            </div>
+            <div class="project-card-body">
+              <h3 class="project-title">브랜드 랜딩 페이지</h3>
+              <p class="project-desc">브랜드 아이덴티티를 반영한 랜딩 페이지. 스크롤 애니메이션과 CTA 최적화.</p>
+              <div class="project-tags">
+                <span>UI/UX</span>
+                <span>반응형</span>
+              </div>
+              <a href="#" class="project-link">자세히 보기 →</a>
+            </div>
+          </article>
+          <article class="project-card">
+            <div class="project-card-image">
+              <div class="project-placeholder project-3"></div>
+            </div>
+            <div class="project-card-body">
+              <h3 class="project-title">대시보드 디자인</h3>
+              <p class="project-desc">데이터 시각화와 사용자 플로우를 고려한 관리자 대시보드 설계.</p>
+              <div class="project-tags">
+                <span>Dashboard</span>
+                <span>Chart</span>
+              </div>
+              <a href="#" class="project-link">자세히 보기 →</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact 폼 -->
+    <section id="contact" class="contact">
+      <div class="container">
+        <h2 class="section-title">Contact</h2>
+        <p class="section-desc">협업이나 문의가 있으시면 편하게 연락해 주세요.</p>
+        <form class="contact-form" id="contactForm">
+          <div class="form-group">
+            <label for="name">이름</label>
+            <input type="text" id="name" name="name" required placeholder="홍길동">
+          </div>
+          <div class="form-group">
+            <label for="email">이메일</label>
+            <input type="email" id="email" name="email" required placeholder="hello@example.com">
+          </div>
+          <div class="form-group">
+            <label for="message">메시지</label>
+            <textarea id="message" name="message" rows="5" required placeholder="메시지를 입력해 주세요."></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">보내기</button>
+        </form>
+        <p class="form-feedback" id="formFeedback" aria-live="polite"></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p class="footer-text">© 2025 Portfolio. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
